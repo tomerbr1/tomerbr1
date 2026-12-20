@@ -1,6 +1,6 @@
 ## Hey, I'm Tomer 👋
 
-I lead test automation infrastructure at work, and build AI developer tools on the side.
+I work on test automation infrastructure, and build AI developer tools on the side.
 
 ### Projects
 
