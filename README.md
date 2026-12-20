@@ -22,7 +22,7 @@ I work on test automation infrastructure, and build AI developer tools on the si
 
 ### Open source
 
-**[prismantis](https://github.com/NahumLitvin/prismantis)** - Contributor: 18 merged PRs, mostly Hebrew and RTL rendering in the terminal.
+**[prismantis](https://github.com/NahumLitvin/prismantis)** - Contributor, mostly Hebrew and RTL rendering in the terminal.
 
 ### Tech
 
