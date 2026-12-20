@@ -1,6 +1,6 @@
 ## Hey, I'm Tomer 👋
 
-I build developer tools, automation systems, and AI integrations - mostly in Python.
+I lead test automation infrastructure at work, and build AI developer tools on the side.
 
 ### Projects
 
